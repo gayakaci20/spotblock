@@ -24,9 +24,4 @@
     <path stroke-width="14" d="M -54,36 C -22,10 22,10 54,36"/>
     <path stroke-width="18" d="M -80,8 C -36,-28 36,-28 80,8"/>
   </g>
-
-  <g stroke-linecap="round">
-    <line stroke="#f35b30" stroke-width="22" x1="-60" y1="110" x2="60" y2="-58"/>
-    <line stroke="#ffffff" stroke-width="5" x1="-60" y1="110" x2="60" y2="-58"/>
-  </g>
 </svg>
